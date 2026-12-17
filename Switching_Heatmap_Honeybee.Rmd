@@ -113,7 +113,7 @@ heat_map_patchy_switches <- ggplot(Patchy_counts, aes(x = Number, y = Letter, fi
     low = "lightblue",
     high = "darkorange"
   ) +
-  labs(title = "Frequency Heatmap Patchy", x = "Number", y = "Letter", fill = "Switches") +
+  labs(x = "Number", y = "Letter", fill = "Switches") +
   theme_minimal() 
   
 
@@ -140,7 +140,7 @@ heat_map_sequence_switches <- ggplot(Sequence_counts, aes(x = Number, y = Letter
     low = "lightblue",
     high = "darkorange"
   ) +
-  labs(title = "Frequency Heatmap Sequence", x = "Number", y = "Letter", fill = "Switches") +
+  labs(x = "Number", y = "Letter", fill = "Switches") +
   theme_minimal() +
   theme(legend.position = "none")
 
